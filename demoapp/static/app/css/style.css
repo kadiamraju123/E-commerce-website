@@ -1,0 +1,41 @@
+.goodnesssecount img{
+    width:100%;
+
+}
+.Lassi {
+    background-color: #cdc8c8;
+    background-image: linear-gradient(#fff7e7, #e1d4d4);
+    background-image: -webkit-linear-gradient(#fff7e7, #e7d9d9);
+    background-image: -moz-linear-gradient(#fff7e7, #ede1e1);
+    background-image: -ms-linear-gradient(#ebe7e0, #e5dede);
+    background-image: -o-linear-gradient(#faf8f4, #e1d4d4);
+    padding: 5px 40px;
+    border: 1px solid #efe5e1;
+    padding-bottom: 20px;
+}
+
+.smbg {
+    background-color: #fff;
+    background-image: linear-gradient(rgba(240, 232, 232, 0.463), #fff);
+    background-image: -webkit-linear-gradient(rgba(244, 242, 246, 0.1), #fff);
+    background-image: -moz-linear-gradient(rgba(232, 226, 236, 0.1), #fff);
+    background-image: -ms-linear-gradient(rgba(240, 235, 245, 0.1), #fff);
+    background-image: -o-linear-gradient(rgba(238, 233, 243, 0.1), #fff);
+}
+
+.Ghee{
+    background-color: #fff;
+    background-image: linear-gradient(rgba(10, 77, 123, 0.1), #fff);
+    background-image: -webkit-linear-gradient(rgba(10, 77, 123, 0.1), #fff);
+}
+.mlkpro {
+    color: #636362;
+    font-size: 22px; /* 'front-size' was incorrect */
+    line-height: 22px;
+    margin-bottom: 15px;
+    margin: 0 auto;
+    text-align: center;
+}
+.goodnesssec a{
+    text-decoration:none;
+}

@@ -1,0 +1,122 @@
+{% extends 'app/base.html' %}
+{% load static %}
+{% block title %}Home{% endblock title %}
+
+{%block banner-slider %}
+<div id="carouselExampleSliderOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="{% static 'app/images/banner/b1.png' %}" class="d-block w-100" alt="banner image">
+    </div>
+    <div class="carousel-item active">
+      <img src="{% static 'app/images/banner/butter.webp' %}" class="d-block w-100" alt="banner image">
+    </div>
+    <div class="carousel-item active">
+      <img src="{% static 'app/images/banner/b3.png' %}" class="d-block w-100" alt="banner image">
+    </div>
+    <div class="carousel-item  active">
+      <img src="{% static 'app/images/banner/b4.png' %}" class="d-block w-100" alt="banner image">
+    </div>
+  </div>
+</div>
+{% endblock banner-slider %}
+
+{% block information %}
+<div class="container">
+    <div class="row bg-success text-center p-5 text-white border-bottom shadow">
+        <h1>Products</h1>
+        <small class="fs-5" style="height:50px;display:block;">Heritage Foods offers a wide range of dairy and value-added products designed to cater to diverse consumer needs. Their milk variants include Toned Milk (3.0% fat), Double Toned Milk (1.5% fat), Full Cream Milk (6.0% fat), Cow Milk (3.5% fat), 
+          Gold and Super Gold Milk (5.5% and 3.8% fat respectively), Standardized Milk (4.5% fat), and UHT Milk with extended shelf life. In the value-added segment, 
+          
+</div>
+{% endblock information %}
+
+{% block main-content %}
+<div class="container">
+  <h2 class="text-center">Dairy Products</h2>
+  <br><br>
+  <div class="row container">
+
+    <!-- Curd -->
+    <div class="col-md-4 col-sm-4 mi-go wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.6s">
+      <div class="goodnesssec smbg">
+        <a href="{% url 'category' 'CR' %}">
+          <div class="goodnesssecount text-center">
+            <img src="{% static 'app/images/product/curd.jpeg' %}" class="img-responsive" alt="Curd" style="width: 100%; max-width: 300px;">
+            <p class="mlkpro">Curd</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Ghee -->
+    <div class="col-md-4 col-sm-4 mi-go wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.6s">
+      <div class="goodnesssec Ghee">
+        <a href="{% url 'category' 'GH' %}">
+          <div class="goodnesssecount text-center">
+            <img src="{% static 'app/images/product/ghee.webp' %}" class="img-responsive" alt="Ghee" style="width: 100%; max-width: 300px;">
+            <p class="mlkpro">Ghee</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Lassi -->
+    <div class="col-md-4 col-sm-4 mi-go wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.6s">
+      <div class="goodnesssec Lassi">
+        <a href="{% url 'category' 'LS' %}">
+          <div class="goodnesssecount text-center">
+            <img src="{% static 'app/images/product/Lassi.png' %}" class="img-responsive" alt="Lassi" style="width: 100%; max-width: 300px;">
+            <p class="mlkpro">Lassi</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+  </div>
+  <br><br>
+  <div class="container"> 
+  <br><br>
+  <div class="row container">
+
+    <!-- Curd -->
+    <div class="col-md-4 col-sm-4 mi-go wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.6s">
+      <div class="goodnesssec smbg">
+        <a href="{% url 'category' 'IC' %}">
+          <div class="goodnesssecount text-center">
+            <img src="{% static 'app/images/product/ice cream.png' %}" class="img-responsive" alt="Curd" style="width: 100%; max-width: 300px;">
+            <p class="mlkpro">Ice cream</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Ghee -->
+    <div class="col-md-4 col-sm-4 mi-go wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.6s">
+      <div class="goodnesssec Ghee">
+        <a href="{% url 'category' 'IC' %}">
+          <div class="goodnesssecount text-center">
+            <img src="{% static 'app/images/product/Kulfi.png' %}" class="img-responsive" alt="Ghee" style="width: 100%; max-width: 300px;">
+            <p class="mlkpro">Kulfi</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Lassi -->
+    <div class="col-md-4 col-sm-4 mi-go wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.6s">
+      <div class="goodnesssec Lassi">
+        <a href="{% url 'category' 'ML' %}">
+          <div class="goodnesssecount text-center">
+            <img src="{% static 'app/images/product/milk.png' %}" class="img-responsive" alt="Lassi" style="width: 100%; max-width: 300px;">
+            <p class="mlkpro">milk</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+
+</div>
+<br/><br/>
+</div>
+{% endblock main-content %}
