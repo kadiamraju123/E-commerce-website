@@ -132,3 +132,7 @@ MEDIA_ROOT = os.path.join(BASE_DIR,'media')
 LOGIN_REDIRECT_URL='/profile/'
 
 EMAIL_BACKEND='django.core.mail.backends.console.EmailBackend'
+
+RAZOR_KEY_ID = os.getenv("RAZOR_KEY_ID", "rzp_test_LxRqAytA5m1RfA")
+RAZOR_KEY_SECRET = os.getenv("RAZOR_KEY_SECRET", "5IXsKXQ4NR89wHUZNs3GNVur")
+

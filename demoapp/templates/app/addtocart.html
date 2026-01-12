@@ -14,7 +14,6 @@
                         <h3>Cart</h3>
                         {% for item in cart %}
                             <div class="cart-item row mb-3">
-                                <!-- Product Image -->
                                 <div class="col-sm-3 text-center align-self-center">
                                     <img src="{{ item.product.product_image.url }}" 
                                          alt="{{ item.product.title }}" 
@@ -22,20 +21,15 @@
                                          height="150" width="150">
                                 </div>
 
-                                <!-- Product Details -->
                                 <div class="col-sm-9">
                                     <h5>{{ item.product.title }}</h5>
                                     <p class="mb-2 text-muted small">{{ item.product.description }}</p>
-                                    
-                                    <!-- Quantity Controls -->
                                     <div class="my-3">
                                         <label for="quantity">Quality:</label>  
                                         <a class="minus-cart btn" pid="{{ item.product.id }}"><i class="fas fa-minus-square fa-lg"></i></a>
                                         <span id="quantity-{{ item.id }}">{{ item.quantity }}</span>
                                         <a class="plus-cart btn" pid="{{ item.product.id }}"><i class="fas fa-plus-square fa-lg"></i></a>
                                     </div>
-
-                                    <!-- Remove & Price -->
                                     <div class="d-flex justify-content-between">
                                         <a href="#" class="remove-cart btn btn-sm btn-secondary mr-3" pid="{{ item.product.id }}">Remove item</a>
                                         <p class="mb-0"><span><strong>Rs. {{ item.product.discounted_price }}</strong></span></p>
@@ -48,7 +42,6 @@
                 </div>
             </div>
 
-            <!-- Cart Summary -->
             <div class="col-sm-4">
                 <div class="card">
                     <div class="card-body">

@@ -1,55 +1,87 @@
 $(document).ready(function() {
-    // Plus button
+
+    // Plus
     $('.plus-cart').click(function() {
         var id = $(this).attr("pid");
-        var eml = $(this).closest(".row").find(".quantity")[0];
+        var quantitySpan = $(this).prev('span');
 
         $.ajax({
             type: "GET",
-            url: "/pluscart/",
+            url: "/pluscart",
             data: { prod_id: id },
             success: function(data) {
-                eml.innerText = data.quantity;
+                quantitySpan.text(data.quantity);
                 $("#amount").text("Rs. " + data.amount);
                 $("#totalamount").text("Rs. " + data.totalamount);
-            },
-            error: function(err) { console.error(err); }
+            }
         });
     });
 
-    // Minus button
+    // Minus
     $('.minus-cart').click(function() {
         var id = $(this).attr("pid");
-        var eml = $(this).closest(".row").find(".quantity")[0];
+        var quantitySpan = $(this).next('span');
 
         $.ajax({
             type: "GET",
-            url: "/minuscart/",
+            url: "/minuscart",
             data: { prod_id: id },
             success: function(data) {
-                eml.innerText = data.quantity;
+                quantitySpan.text(data.quantity);
                 $("#amount").text("Rs. " + data.amount);
                 $("#totalamount").text("Rs. " + data.totalamount);
-            },
-            error: function(err) { console.error(err); }
+            }
         });
     });
 
-    // Remove button
-    $('.remove-cart').click(function() {
-        var id = $(this).attr("paid");
-        var row = $(this).closest(".row");
+    // Remove
+    $('.remove-cart').click(function(e) {
+        e.preventDefault();
+        var id = $(this).attr("pid");
+        var cartItem = $(this).closest('.cart-item');
 
         $.ajax({
             type: "GET",
-            url: "/removecart/",
+            url: "/removecart",
             data: { prod_id: id },
             success: function(data) {
-                row.remove();
+                cartItem.remove();
                 $("#amount").text("Rs. " + data.amount);
                 $("#totalamount").text("Rs. " + data.totalamount);
-            },
-            error: function(err) { console.error(err); }
+
+                if (data.amount === 0) {
+                    $('.container').html('<h1 class="text-center mb-5">Cart is Empty</h1>');
+                }
+            }
         });
+    });
+
+});
+$('.plus-wishlist').click(function () {
+    var id = $(this).attr("pid").toString();
+    $.ajax({
+        type: "GET",
+        url: "/pluswishlist",
+        data: {
+            prod_id: id
+        },
+        success: function (data) {
+            window.location.href = `/product-detail/${id}`;
+        }
     });
 });
+
+$('.minus-wishlist').click(function () {
+    var id = $(this).attr("pid").toString();
+    $.ajax({
+        type: "GET",
+        url: "/minuswishlist",
+        data: {
+            prod_id: id
+        },
+        success: function (data) {
+            window.location.href = `/product-detail/${id}`;
+        }
+    });
+});
+

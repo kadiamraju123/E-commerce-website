@@ -25,7 +25,7 @@
                 {% for prod in product_list %}
                     <div class="col-md-4 mb-4">
                         <div class="card h-100 text-center">
-                            <a href="{% url 'productdetail' prod.id %}" class="btn">
+                            <a href="{% url 'product-detail' prod.id %}" class="btn">
                                 <img src="{{ prod.product_image.url }}" class="card-img-top" width="300px" height="300px" alt="{{ prod.title }}">
                                 <div class="card-body">
                                     <h5 class="card-title">{{ prod.title }}</h5>
