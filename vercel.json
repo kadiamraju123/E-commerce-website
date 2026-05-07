@@ -1,11 +1,9 @@
 {
-  "version": 2,
-  "builds": [
-    {
-      "src": "firstproject/wsgi.py",
-      "use": "@vercel/python"
+  "functions": {
+    "firstproject/wsgi.py": {
+      "runtime": "@vercel/python@3.2.1"
     }
-  ],
+  },
   "routes": [
     {
       "src": "/(.*)",
